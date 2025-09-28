@@ -1,0 +1,3 @@
+# 1st do server then mdodel then its controller then its route
+node_modules/
+.env
